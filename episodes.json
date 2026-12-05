@@ -249,6 +249,16 @@
    "size": 2625408,
    "type": "audio/mpeg",
    "duration": 328.11
+  },
+  {
+   "id": "ep_1796512283476",
+   "t": 1796512283476,
+   "title": "Saturday 5 December: Dossier: Tesla FSD in Europe",
+   "description": "<p>Dossier: Tesla FSD in Europe</p>",
+   "file": "episodes/ep_1796512283476.mp3",
+   "size": 3619008,
+   "type": "audio/mpeg",
+   "duration": 452.3200000000001
   }
  ]
 }
