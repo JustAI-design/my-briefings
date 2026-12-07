@@ -269,6 +269,16 @@
    "size": 5597952,
    "type": "audio/mpeg",
    "duration": 699.6800000000002
+  },
+  {
+   "id": "ep_1796685477890",
+   "t": 1796685477890,
+   "title": "Monday 7 December: Deep dive: OpenAI Chief Scientist Calls for a Stopping Point",
+   "description": "<p>Deep dive: OpenAI Chief Scientist Calls for a Stopping Point</p>",
+   "file": "episodes/ep_1796685477890.mp3",
+   "size": 7131072,
+   "type": "audio/mpeg",
+   "duration": 891.3299999999997
   }
  ]
 }
