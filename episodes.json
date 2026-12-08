@@ -344,6 +344,17 @@
    "size": 16035456,
    "type": "audio/mpeg",
    "duration": 1002.1600000000002
+  },
+  {
+   "id": "ep_1796767962479",
+   "t": 1796767962479,
+   "title": "Tuesday, December 8: Fiction: The Subglottal Archive",
+   "image": "episodes/ep_1796767962479.jpg",
+   "description": "<p>Fiction: The Subglottal Archive</p>",
+   "file": "episodes/ep_1796767962479.mp3",
+   "size": 11374080,
+   "type": "audio/mpeg",
+   "duration": 710.8300000000003
   }
  ]
 }
