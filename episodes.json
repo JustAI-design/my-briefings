@@ -333,6 +333,17 @@
    "size": 2928768,
    "type": "audio/mpeg",
    "duration": 183
+  },
+  {
+   "id": "ep_1796767752145",
+   "t": 1796767752145,
+   "title": "Tuesday, December 8: Long read: What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "image": "episodes/ep_1796767752145.jpg",
+   "description": "<p>Long read: What Can We Learn From the Absurdity of Boltzmann Brains?</p><p><strong>Long read: What Can We Learn From the Absurdity of Boltzmann Brains? (published 2026-12-07)</strong></p><ul><li><a href=\"https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207\">What Can We Learn From the Absurdity of Boltzmann Brains? (quantamagazine.org, 2026-12-07)</a></li><li><a href=\"https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/\">What Can We Learn From the Absurdity of Boltzmann Brains? | Quanta Magazine</a></li></ul>",
+   "file": "episodes/ep_1796767752145.mp3",
+   "size": 16035456,
+   "type": "audio/mpeg",
+   "duration": 1002.1600000000002
   }
  ]
 }
