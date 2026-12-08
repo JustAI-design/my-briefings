@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Audio Briefing</title>
+    <title>Field Notes</title>
     <link>https://justai-design.github.io/my-briefings/</link>
     <atom:link href="https://justai-design.github.io/my-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI and science news, dossiers, debates and long reads, written and voiced with Gemini.</description>
     <language>en</language>
-    <itunes:author>Daily Audio Briefing</itunes:author>
+    <itunes:author>Field Notes Author</itunes:author>
+    <itunes:owner><itunes:name>Field Notes Author</itunes:name><itunes:email>jorge.simao@gmail.com</itunes:email></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"/>
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
-    <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Audio Briefing</title><link>https://justai-design.github.io/my-briefings/</link></image>
+    <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Field Notes</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
       <title>Tuesday, December 8: News brief</title>
       <description><![CDATA[<p>News brief</p><p><strong>News brief</strong></p><ul><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkz4sMHSFd-lmDcPADouAWaxu5Mj9XP4bnxrMTywYLLG5cCvLC0RR2GRsvOvcybOdf9GJLFoKCRhBv4iEcu7m3D657XArmJsnRHFCpDtyhAAK8udL_T9i__hc-yunuugvzYblXMtXbBln7pg5KPgjwBY939SMNwawrR51_D5rlp3efMMkKx6U90WGFOnP9A91MCJ8=">reddit.com</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLM-ioWL07XFVbtKOJys6pamOe1yOAuQM9R38GkB8H6M5FLRjEZGyZb_c8_jkJRRPVIVekmEQf_-m-91vPp68-FAQYtkx28OQOUukmxEbGDZxPEcblR7NRys-CbLkrMgj-zMY9D3qqi6lBI3ZJUWdk2Lxb4js3rfWfYO4XXBFCdDXSIVxbSj9U2LUfaeoJdUK_">unn.ua</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm463eKAU3VB1XUcpdVv57HYLBc-rimSbKu1QvBfP4rJHCWbyE0ffmbqOsWhTlkI3GMyLhZ7kkZsxqh--9iYhtLI0_INSYjBjhik5bMzNZsrM7d2yo7oAf5SV2X5O3ia-odSl4MNzdKo1YwHswt4wGxFgBaBy7OL4bYwk64QKt-i9nNXshe5gULxyRiU4KFt9EaynXz8nuwIyz4kesc-9fQz_Oxg==">theguardian.com</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3AFIN8I6qv3DlbO9rWZGvSJnQZfvB6J6M4cMNHcrVWSg5dBoQAo3gyUlrTOWqGbErSPyIeyCFP3XiV9QwyhNbTWvBA2Zi4D0aEp0sxoWgk8gO3H-xeNpiblMsgLJq8kJiaIX81zgNUe0O8We1TcpnLt49d6Bq7c1OT0xzsh7faDA3jFrRqiyA">aiweekly.co</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1Q0QWXyvWtjeG4ZMuxKAQgSabPogJN-iHTnDGFonvwlYVt96UtomXwQRgOxl8Ayk_oNAjk_pti-jcZzk-fapKK1j5_yynquPxXvRCAa3A-Hs9tuF0a4QxxRGTTuGGKqcdhsKuHCVqPbAs35FL8J6-ODGSJionLfgOflvXWlO9HoiuzjeWNb0X1va-CAG8bL6bqhhcCErPNbYwETTsxYLDov7WuSYIDEcHiJI244EdGfV3smSEXnGqmTg4vg==">thehindu.com</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWoV7W4o7WNtsbsJdY2XhH1JpcQA-5ehawpImsLx7Pd7rWEwy8rFXEOKMRMiGl1tu06pYweI7_rv2l8Dipxstb2ugvYk85t-EigUw1-MUdlVwDy0iVZREjdSKSb5tR5Ad7C75vhGTTx71hEfgNaTYgu0fhD6Uobse11s5IGxTGln8RCNZWNldIjzeLlWFelpv_zg==">unn.ua</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwScMAXOGKTvRRPgPJ3Cb6HHBbLZppmDkN-9bDCpmCRzmv9UgSpFvtYdmZqfbcCxOmSOeULQysWfpo93fZbi-BvFiWyZXB9ylUIiYqvL1Hj2O22ry_IVCAQTwfTVtCjm-K6UF6kwTAZ2kQGSfomkUY2JNLIOZf6y6hCospKaJfkXwmVWcul8aS37e7_rpsGF1VKJ9__0tTt5lezjwZ_WC_2rVDqvk2KfuiHEXEYSI-MyeZOJUZyjo57LRHup6f76aukRdWbQhhs4Byn4pwlWHoCqxF">morningstar.com</a></li><li><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEalYbcZl5NFUvGMhJFBKCtIYuT4XPQcS0q8NjOiXb6Lp-OE0ZYSoJJGtskFAHR5U7uVLeM_CYuGOOvS5n9k1ULHhLbeiZ32a2MZLdRP0PMRR-BjvRXtQekYVxmAtEmPT-uFZlpV6YIpuzYmyw2_vr4Ujud-DhUeMrJ-djkaofYYWWsv5p3-4DUd76cpWbLL0z3ZUrWqiE=">theguardian.com</a></li></ul>]]></description>
