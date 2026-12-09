@@ -355,6 +355,18 @@
    "size": 11374080,
    "type": "audio/mpeg",
    "duration": 710.8300000000003
+  },
+  {
+   "id": "ep_1796857622932",
+   "t": 1796857622932,
+   "title": "The Quiet Frontier, episode 1: Dynamical Dark Energy and the Shifting Cosmos",
+   "ep": 1,
+   "image": "episodes/ep_1796857622932.jpg",
+   "description": "<p>Deep dive: Dynamical Dark Energy and the Shifting Cosmos</p>",
+   "file": "episodes/ep_1796857622932.mp3",
+   "size": 13301376,
+   "type": "audio/mpeg",
+   "duration": 831.2699999999999
   }
  ]
 }
