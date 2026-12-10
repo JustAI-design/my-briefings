@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Field Notes</title>
+    <title>Audio Briefing</title>
     <link>https://justai-design.github.io/my-briefings/</link>
     <atom:link href="https://justai-design.github.io/my-briefings/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI and science news, dossiers, debates and long reads, written and voiced with Gemini.</description>
     <language>en</language>
-    <itunes:author>The Field Desk</itunes:author>
-    <itunes:owner><itunes:name>The Field Desk</itunes:name><itunes:email>jorge.simao@gmail.com</itunes:email></itunes:owner>
+    <itunes:author>Daily Audio Briefing</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology"/>
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
-    <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Field Notes</title><link>https://justai-design.github.io/my-briefings/</link></image>
+    <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Audio Briefing</title><link>https://justai-design.github.io/my-briefings/</link></image>
+    <item>
+      <title>Fiction: The Jura Standard</title>
+      <description><![CDATA[<p>Fiction: The Jura Standard</p>]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:42:05 GMT</pubDate>
+      <guid isPermaLink="false">ep_1796902925772</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1796902925772.mp3" length="15732864" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1796902925772.jpg"/>
+      <itunes:duration>00:16:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Quiet Frontier, episode 1: Dynamical Dark Energy and the Shifting Cosmos</title>
       <description><![CDATA[<p>Deep dive: Dynamical Dark Energy and the Shifting Cosmos</p>]]></description>
