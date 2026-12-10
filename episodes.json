@@ -367,6 +367,17 @@
    "size": 13301376,
    "type": "audio/mpeg",
    "duration": 831.2699999999999
+  },
+  {
+   "id": "ep_1796902925772",
+   "t": 1796902925772,
+   "title": "Fiction: The Jura Standard",
+   "image": "episodes/ep_1796902925772.jpg",
+   "description": "<p>Fiction: The Jura Standard</p>",
+   "file": "episodes/ep_1796902925772.mp3",
+   "size": 15732864,
+   "type": "audio/mpeg",
+   "duration": 983.2400000000004
   }
  ]
 }
