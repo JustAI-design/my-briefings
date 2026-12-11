@@ -400,6 +400,18 @@
    "size": 8986368,
    "type": "audio/mpeg",
    "duration": 561.6
+  },
+  {
+   "id": "ep_1797026668082",
+   "t": 1797026668082,
+   "title": "The Quiet Frontier, episode 2: The Twisted Light of the Big Bang",
+   "ep": 2,
+   "image": "episodes/ep_1797026668082.jpg",
+   "description": "<p>Deep dive: The Twisted Light of the Big Bang</p>",
+   "file": "episodes/ep_1797026668082.mp3",
+   "size": 12632064,
+   "type": "audio/mpeg",
+   "duration": 789.4399999999998
   }
  ]
 }
