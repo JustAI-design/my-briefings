@@ -389,6 +389,17 @@
    "size": 5760768,
    "type": "audio/mpeg",
    "duration": 360.00000000000006
+  },
+  {
+   "id": "ep_1797013800706",
+   "t": 1797013800706,
+   "title": "Paper club: AI R&D Risk Update: December 2026",
+   "image": "episodes/ep_1797013800706.jpg",
+   "description": "<p>Paper club: AI R&amp;D Risk Update: December 2026</p>",
+   "file": "episodes/ep_1797013800706.mp3",
+   "size": 8986368,
+   "type": "audio/mpeg",
+   "duration": 561.6
   }
  ]
 }
