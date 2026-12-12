@@ -13,6 +13,17 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>Star Stories, episode 4: Early Dark Energy and the Cosmic Sound Ruler</title>
+      <description><![CDATA[<p>Deep dive: Early Dark Energy and the Cosmic Sound Ruler</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 22:05:15 GMT</pubDate>
+      <guid isPermaLink="false">ep_1797113115070</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1797113115070.mp3" length="12601728" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1797113115070.jpg"/>
+      <itunes:duration>00:13:08</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Steel and Counter-Steel, episode 1: Governments should prohibit the open release of frontier AI model weights</title>
       <description><![CDATA[<p>Steelman and rebuttal: Governments should prohibit the open release of frontier AI model weights</p>]]></description>
       <pubDate>Sat, 12 Dec 2026 21:07:41 GMT</pubDate>
