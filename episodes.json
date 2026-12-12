@@ -494,6 +494,18 @@
    "size": 12601728,
    "type": "audio/mpeg",
    "duration": 787.5499999999997
+  },
+  {
+   "id": "ep_1797117731626",
+   "t": 1797117731626,
+   "title": "The Archive at Lisbon, episode 1: The Grammar of Omission",
+   "ep": 1,
+   "image": "episodes/ep_1797117731626.jpg",
+   "description": "<p>Fiction: The Grammar of Omission</p>",
+   "file": "episodes/ep_1797117731626.mp3",
+   "size": 11743488,
+   "type": "audio/mpeg",
+   "duration": 733.9200000000002
   }
  ]
 }
