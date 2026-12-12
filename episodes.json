@@ -423,6 +423,17 @@
    "size": 2823168,
    "type": "audio/mpeg",
    "duration": 176.4
+  },
+  {
+   "id": "ep_1797097262893",
+   "t": 1797097262893,
+   "title": "Deep dive: Why There Are Only Eight Gluons",
+   "image": "episodes/ep_1797097262893.jpg",
+   "description": "<p>Deep dive: Why There Are Only Eight Gluons</p><p><strong>Deep dive: Why There Are Only Eight Gluons</strong></p><ul><li><a href=\"https://bigthink.com/starts-with-a-bang/why-8-types-gluon/\">https://bigthink.com/starts-with-a-bang/why-8-types-gluon/</a></li></ul>",
+   "file": "episodes/ep_1797097262893.mp3",
+   "size": 13493376,
+   "type": "audio/mpeg",
+   "duration": 843.2699999999999
   }
  ]
 }
