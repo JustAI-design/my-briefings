@@ -458,6 +458,18 @@
    "size": 13684608,
    "type": "audio/mpeg",
    "duration": 855.2199999999998
+  },
+  {
+   "id": "ep_1797109105132",
+   "t": 1797109105132,
+   "title": "Minds Not Like Ours, episode 1: Diagnosing the Explicit-to-Applied Theory of Mind Gap in LLMs",
+   "ep": 1,
+   "image": "episodes/ep_1797109105132.jpg",
+   "description": "<p>Paper club: Diagnosing the Explicit-to-Applied Theory of Mind Gap in LLMs</p>",
+   "file": "episodes/ep_1797109105132.mp3",
+   "size": 9565440,
+   "type": "audio/mpeg",
+   "duration": 597.7899999999998
   }
  ]
 }
