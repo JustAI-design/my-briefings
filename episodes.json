@@ -482,6 +482,18 @@
    "size": 5717760,
    "type": "audio/mpeg",
    "duration": 357.31000000000006
+  },
+  {
+   "id": "ep_1797113115070",
+   "t": 1797113115070,
+   "title": "Star Stories, episode 4: Early Dark Energy and the Cosmic Sound Ruler",
+   "ep": 4,
+   "image": "episodes/ep_1797113115070.jpg",
+   "description": "<p>Deep dive: Early Dark Energy and the Cosmic Sound Ruler</p>",
+   "file": "episodes/ep_1797113115070.mp3",
+   "size": 12601728,
+   "type": "audio/mpeg",
+   "duration": 787.5499999999997
   }
  ]
 }
