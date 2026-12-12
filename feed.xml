@@ -13,6 +13,17 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>Steel and Counter-Steel, episode 1: Governments should prohibit the open release of frontier AI model weights</title>
+      <description><![CDATA[<p>Steelman and rebuttal: Governments should prohibit the open release of frontier AI model weights</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 21:07:41 GMT</pubDate>
+      <guid isPermaLink="false">ep_1797109661225</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1797109661225.mp3" length="5717760" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1797109661225.jpg"/>
+      <itunes:duration>00:05:57</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Minds Not Like Ours, episode 1: Diagnosing the Explicit-to-Applied Theory of Mind Gap in LLMs</title>
       <description><![CDATA[<p>Paper club: Diagnosing the Explicit-to-Applied Theory of Mind Gap in LLMs</p>]]></description>
       <pubDate>Sat, 12 Dec 2026 20:58:25 GMT</pubDate>
