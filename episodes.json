@@ -470,6 +470,18 @@
    "size": 9565440,
    "type": "audio/mpeg",
    "duration": 597.7899999999998
+  },
+  {
+   "id": "ep_1797109661225",
+   "t": 1797109661225,
+   "title": "Steel and Counter-Steel, episode 1: Governments should prohibit the open release of frontier AI model weights",
+   "ep": 1,
+   "image": "episodes/ep_1797109661225.jpg",
+   "description": "<p>Steelman and rebuttal: Governments should prohibit the open release of frontier AI model weights</p>",
+   "file": "episodes/ep_1797109661225.mp3",
+   "size": 5717760,
+   "type": "audio/mpeg",
+   "duration": 357.31000000000006
   }
  ]
 }
