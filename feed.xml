@@ -13,6 +13,17 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>Star Stories, episode 3: The Dark Dimension</title>
+      <description><![CDATA[<p>Deep dive: The Dark Dimension</p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 18:35:38 GMT</pubDate>
+      <guid isPermaLink="false">ep_1797100538612</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1797100538612.mp3" length="13684608" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1797100538612.jpg"/>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Overlooked Shelf, episode 1: The Thing Itself by Adam Roberts</title>
       <description><![CDATA[<p>Book review: The Thing Itself by Adam Roberts</p>]]></description>
       <pubDate>Sat, 12 Dec 2026 18:18:32 GMT</pubDate>
