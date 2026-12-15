@@ -561,6 +561,17 @@
    "size": 2544768,
    "type": "audio/mpeg",
    "duration": 158.99
+  },
+  {
+   "id": "ep_1797339516925",
+   "t": 1797339516925,
+   "title": "Dossier: EU Approves Tesla Assisted Driving",
+   "image": "episodes/ep_1797339516925.jpg",
+   "description": "<p>Dossier: EU Approves Tesla Assisted Driving</p>",
+   "file": "episodes/ep_1797339516925.mp3",
+   "size": 9067008,
+   "type": "audio/mpeg",
+   "duration": 566.6399999999999
   }
  ]
 }
