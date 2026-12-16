@@ -594,6 +594,18 @@
    "size": 2609664,
    "type": "audio/mpeg",
    "duration": 163.04
+  },
+  {
+   "id": "ep_1797412003215",
+   "t": 1797412003215,
+   "title": "The Edge of the Map, episode 1: The Platonic Representation Hypothesis",
+   "ep": 1,
+   "image": "episodes/ep_1797412003215.jpg",
+   "description": "<p>Deep dive: The Platonic Representation Hypothesis</p>",
+   "file": "episodes/ep_1797412003215.mp3",
+   "size": 16302720,
+   "type": "audio/mpeg",
+   "duration": 1018.8699999999997
   }
  ]
 }
