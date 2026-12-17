@@ -652,6 +652,18 @@
    "size": 2508288,
    "type": "audio/mpeg",
    "duration": 156.7
+  },
+  {
+   "id": "ep_1797511972112",
+   "t": 1797511972112,
+   "title": "The Frozen Frontier, episode 1: The Echo Shelf",
+   "ep": 1,
+   "image": "episodes/ep_1797511972112.jpg",
+   "description": "<p>Fiction: The Echo Shelf</p>",
+   "file": "episodes/ep_1797511972112.mp3",
+   "size": 11454720,
+   "type": "audio/mpeg",
+   "duration": 715.8600000000002
   }
  ]
 }
