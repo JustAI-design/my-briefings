@@ -13,6 +13,16 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>Fiction: The Seed Bank</title>
+      <description><![CDATA[<p>Fiction: The Seed Bank</p>]]></description>
+      <pubDate>Fri, 18 Dec 2026 22:08:28 GMT</pubDate>
+      <guid isPermaLink="false">ep_1797631708382</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1797631708382.mp3" length="10905216" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1797631708382.jpg"/>
+      <itunes:duration>00:11:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Star Stories, episode 5: The Local Supervoid</title>
       <description><![CDATA[<p>Deep dive: The Local Supervoid</p>]]></description>
       <pubDate>Fri, 18 Dec 2026 22:04:28 GMT</pubDate>
