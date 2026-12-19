@@ -720,6 +720,18 @@
    "size": 2658816,
    "type": "audio/mpeg",
    "duration": 166.11
+  },
+  {
+   "id": "ep_1797717880495",
+   "t": 1797717880495,
+   "title": "Star Stories, episode 6: The Cosmic Clumpiness Crisis",
+   "ep": 6,
+   "image": "episodes/ep_1797717880495.jpg",
+   "description": "<p>Deep dive: The Cosmic Clumpiness Crisis</p>",
+   "file": "episodes/ep_1797717880495.mp3",
+   "size": 13908480,
+   "type": "audio/mpeg",
+   "duration": 869.2099999999998
   }
  ]
 }
