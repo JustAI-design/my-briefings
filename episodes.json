@@ -765,6 +765,17 @@
    "size": 2636160,
    "type": "audio/mpeg",
    "duration": 164.69000000000003
+  },
+  {
+   "id": "ep_1797955541551",
+   "t": 1797955541551,
+   "title": "Deep dive: The Fermi Paradox and the Silence of the Galaxy",
+   "image": "episodes/ep_1797955541551.jpg",
+   "description": "<p>Deep dive: The Fermi Paradox and the Silence of the Galaxy</p><p><strong>Deep dive: The Fermi Paradox and the Silence of the Galaxy</strong></p><ul><li><a href=\"https://www.youtube.com/watch?v=k7b6NLN9Els\">YouTube video</a></li></ul>",
+   "file": "episodes/ep_1797955541551.mp3",
+   "size": 18668160,
+   "type": "audio/mpeg",
+   "duration": 1166.6999999999994
   }
  ]
 }
