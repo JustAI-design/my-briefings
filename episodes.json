@@ -788,6 +788,18 @@
    "size": 8335488,
    "type": "audio/mpeg",
    "duration": 520.9100000000001
+  },
+  {
+   "id": "ep_1798016663744",
+   "t": 1798016663744,
+   "title": "The Edge of the Map, episode 2: Organoid Intelligence and Living Wetware",
+   "ep": 2,
+   "image": "episodes/ep_1798016663744.jpg",
+   "description": "<p>Deep dive: Organoid Intelligence and Living Wetware</p>",
+   "file": "episodes/ep_1798016663744.mp3",
+   "size": 12174720,
+   "type": "audio/mpeg",
+   "duration": 760.8499999999997
   }
  ]
 }
