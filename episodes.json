@@ -800,6 +800,18 @@
    "size": 12174720,
    "type": "audio/mpeg",
    "duration": 760.8499999999997
+  },
+  {
+   "id": "ep_1798236295697",
+   "t": 1798236295697,
+   "title": "Star Stories, episode 7: The Black Hole Stars of Cosmic Dawn",
+   "ep": 7,
+   "image": "episodes/ep_1798236295697.jpg",
+   "description": "<p>Deep dive: The Black Hole Stars of Cosmic Dawn</p>",
+   "file": "episodes/ep_1798236295697.mp3",
+   "size": 13628928,
+   "type": "audio/mpeg",
+   "duration": 851.7499999999998
   }
  ]
 }
