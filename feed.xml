@@ -13,6 +13,17 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>Star Stories, episode 8: The Cosmic Dipole Anomaly</title>
+      <description><![CDATA[<p>Deep dive: The Cosmic Dipole Anomaly</p>]]></description>
+      <pubDate>Sat, 26 Dec 2026 22:04:51 GMT</pubDate>
+      <guid isPermaLink="false">ep_1798322691553</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1798322691553.mp3" length="14049408" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1798322691553.jpg"/>
+      <itunes:duration>00:14:38</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Star Stories, episode 7: The Black Hole Stars of Cosmic Dawn</title>
       <description><![CDATA[<p>Deep dive: The Black Hole Stars of Cosmic Dawn</p>]]></description>
       <pubDate>Fri, 25 Dec 2026 22:04:55 GMT</pubDate>
