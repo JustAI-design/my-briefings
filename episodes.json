@@ -812,6 +812,18 @@
    "size": 13628928,
    "type": "audio/mpeg",
    "duration": 851.7499999999998
+  },
+  {
+   "id": "ep_1798322691553",
+   "t": 1798322691553,
+   "title": "Star Stories, episode 8: The Cosmic Dipole Anomaly",
+   "ep": 8,
+   "image": "episodes/ep_1798322691553.jpg",
+   "description": "<p>Deep dive: The Cosmic Dipole Anomaly</p>",
+   "file": "episodes/ep_1798322691553.mp3",
+   "size": 14049408,
+   "type": "audio/mpeg",
+   "duration": 878.0299999999997
   }
  ]
 }
