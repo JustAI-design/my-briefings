@@ -858,6 +858,18 @@
    "size": 15424512,
    "type": "audio/mpeg",
    "duration": 963.9799999999996
+  },
+  {
+   "id": "ep_1798914044076",
+   "t": 1798914044076,
+   "title": "The Edge of the Map, episode 3: The World Model Dilemma",
+   "ep": 3,
+   "image": "episodes/ep_1798914044076.jpg",
+   "description": "<p>Deep dive: The World Model Dilemma</p>",
+   "file": "episodes/ep_1798914044076.mp3",
+   "size": 16507392,
+   "type": "audio/mpeg",
+   "duration": 1031.6599999999996
   }
  ]
 }
