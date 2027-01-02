@@ -13,6 +13,17 @@
     <itunes:image href="https://justai-design.github.io/my-briefings/cover.png"/>
     <image><url>https://justai-design.github.io/my-briefings/cover.png</url><title>Margins</title><link>https://justai-design.github.io/my-briefings/</link></image>
     <item>
+      <title>The Edge of the Map, episode 3: The World Model Dilemma</title>
+      <description><![CDATA[<p>Deep dive: The World Model Dilemma</p>]]></description>
+      <pubDate>Sat, 02 Jan 2027 18:20:44 GMT</pubDate>
+      <guid isPermaLink="false">ep_1798914044076</guid>
+      <enclosure url="https://justai-design.github.io/my-briefings/episodes/ep_1798914044076.mp3" length="16507392" type="audio/mpeg"/>
+      <itunes:image href="https://justai-design.github.io/my-briefings/episodes/ep_1798914044076.jpg"/>
+      <itunes:duration>00:17:12</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Star Stories, episode 9: The Asteroid-Mass Black Hole Mystery</title>
       <description><![CDATA[<p>Deep dive: The Asteroid-Mass Black Hole Mystery</p>]]></description>
       <pubDate>Fri, 01 Jan 2027 22:05:14 GMT</pubDate>
